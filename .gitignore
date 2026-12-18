@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets et configuration locale (Streamlit inclus)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Journaux
+*.log
+
+# NE PAS ignorer : modeles/ et mon_modele_local/
+# L'application déployée sur Streamlit Cloud lit ces fichiers depuis le dépôt.
